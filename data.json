@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:09:16Z",
+  "updated": "2026-12-07T13:02:32Z",
   "team": "Tulsa Soccer Club GA 10/11",
   "record": {
     "w": 4,
@@ -12,7 +12,7 @@
     "of": 11,
     "note": "8th on 1.00 points per game, goal difference -9; Dallas Surf 7th on 1.13, Lou Fusz White 9th on 0.71"
   },
-  "standingsNote": "Through Sun Nov 22 · as posted on GotSport Sat Dec 5 · GotSport now counts no win as more than 5 goals",
+  "standingsNote": "Through Sun Nov 22 · as posted on GotSport Mon Dec 7 · GotSport now counts no win as more than 5 goals",
   "fixtures": [
     {
       "t": "2026-09-05T13:00",
@@ -915,6 +915,14 @@
   ],
   "notes": [
     {
+      "text": "Tulsa went unbeaten at the GA Winter Showcase in California, Dec 3-6, and finished top of their four-team U16 Showcase bracket: 1-1 with Salvo SC, 2-2 with Seattle Reign Academy and a 4-0 win over IMG Academy. These are showcase games and do not count in the Frontier Conference table. GotSport lists no goalscorers.",
+      "source": "https://system.gotsport.com/org_event/events/57952/schedules?team=4470159"
+    },
+    {
+      "text": "Tulsa's next two opponents were also unbeaten at the Winter Showcase. Atletico Dallas beat Elmbrook United 2-0 and Wasatch SC 1-0 and drew 1-1 with Syracuse Development Academy. Dallas Surf drew 2-2 with Sockers FC and 1-1 with City SC Southwest, then beat Soccer Chance Academy 6-1.",
+      "source": "https://system.gotsport.com/org_event/events/57952"
+    },
+    {
       "text": "The Girls Academy league's Instagram feed shows RISE SC player Arianna Rivera with a call-up to the El Salvador U16 national team. The post as shown on the league site carries no date and does not say which RISE team she plays for.",
       "source": "https://girlsacademyleague.com/"
     },
@@ -927,10 +935,6 @@
       "source": "https://girlsacademyleague.com/2026/10/champions-cup-showcase-qualifier-announced/"
     },
     {
-      "text": "GA opened club membership applications for the 2027-28 season on Nov 2. The announcement is league-wide and names no Frontier Conference club.",
-      "source": "https://girlsacademyleague.com/"
-    },
-    {
       "text": "GA has named Joe Nemzer as its new Sporting Director, announced in November. The announcement is league-wide and names no Frontier Conference club.",
       "source": "https://girlsacademyleague.com/2026/11/girls-academy-announces-joe-nemzer-as-new-sporting-director/"
     },
@@ -939,15 +943,15 @@
       "source": "https://girlsacademyleague.com/2026/11/girls-academy-announces-caitlin-young-as-senior-director-of-player-development-and-pathways/"
     }
   ],
-  "notesFallback": "No goalscorers, honors or player news published this week by the club, the GA league or local press. No Frontier games were played over Thanksgiving weekend, and GotSport does not post match sheets for this conference.",
+  "notesFallback": "No goalscorers, honors or player news published this week by the club, the GA league or local press. GotSport does not post match sheets for the Winter Showcase or for this conference.",
   "roundup": {
-    "week": "Week of Nov 30",
+    "week": "Week of Dec 7",
     "lines": [
-      "No Frontier Conference games were played over Thanksgiving weekend. Tulsa last played at the Frontier Summit on Nov 14-15, losing 1-5 to HTX and 0-2 to HTX North.",
-      "Tulsa stay 8th of 11 at 4-8-3 on 1.00 points per game. Dallas Surf are 7th on 1.13 and Lou Fusz White are 9th on 0.71.",
-      "Nothing moved in the table this week. Lou Fusz Gold and HTX are level at the top on 2.65, with Gold ahead on goal difference.",
-      "Next up is Atletico Dallas away on Sat Dec 12 at 10:00am at Dallas Soccer Park, then Dallas Surf away on Sun Dec 13 at 9:00am. Atletico Dallas are 3rd on 1.81, are unbeaten in their last four (0-0, 1-1, 2-0, 4-0) and beat Tulsa 2-0 in September.",
-      "Dallas Surf have one win in their last four, 3-0 at RISE SC, plus draws with HTX North and San Antonio City. Tulsa beat them 2-0 in September."
+      "Tulsa went unbeaten at the GA Winter Showcase in California: 1-1 with Salvo SC on Thursday, 2-2 with Seattle Reign Academy on Saturday and a 4-0 win over IMG Academy on Sunday. That put them top of their four-team showcase bracket.",
+      "Showcase games do not count in the Frontier Conference, so Tulsa stay 8th of 11 at 4-8-3 on 1.00 points per game. Dallas Surf are 7th on 1.13 and Lou Fusz White are 9th on 0.71.",
+      "Nothing moved in the table. No conference games have been played since Nov 22, and Lou Fusz Gold and HTX are still level at the top on 2.65.",
+      "Next up is Atletico Dallas away on Sat Dec 12 at 10:00am at Dallas Soccer Park. They are 3rd on 1.81, beat Tulsa 2-0 in September and went unbeaten at the showcase with two wins and a draw, conceding once.",
+      "Then Dallas Surf away on Sun Dec 13 at 9:00am at Southwood Sports Complex. Surf were also unbeaten at the showcase, with two draws and a 6-1 win. Tulsa beat them 2-0 in September."
     ]
   },
   "staff": [
@@ -968,5 +972,5 @@
       "role": "Manager"
     }
   ],
-  "checked": "2026-12-07T05:08:58Z"
+  "checked": "2026-12-07T13:02:32Z"
 }
