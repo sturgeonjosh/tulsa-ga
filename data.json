@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-07T13:02:32Z",
+  "updated": "2026-12-13T21:59:20Z",
   "team": "Tulsa Soccer Club GA 10/11",
   "record": {
     "w": 4,
-    "l": 8,
+    "l": 9,
     "d": 3,
-    "note": "4-8-3 from fifteen games, 19 scored and 29 conceded. Lost both Frontier Summit games in The Woodlands: 1-5 to HTX on Saturday and 0-2 to HTX North on Sunday."
+    "note": "4-9-3 from sixteen games. Lost 1-5 away at Atletico Dallas on Saturday, Dec 12. Sunday at Dallas Surf not posted on GotSport yet."
   },
   "position": {
     "rank": 8,
     "of": 11,
-    "note": "8th on 1.00 points per game, goal difference -9; Dallas Surf 7th on 1.13, Lou Fusz White 9th on 0.71"
+    "note": "8th on 0.94 points per game, goal difference -13; Dallas Surf 7th on 1.06, Lou Fusz White 9th on 0.71"
   },
-  "standingsNote": "Through Sun Nov 22 · as posted on GotSport Mon Dec 7 · GotSport now counts no win as more than 5 goals",
+  "standingsNote": "Through Sat Dec 12 · as posted on GotSport Sun Dec 13 · GotSport counts no win as more than 5 goals",
   "fixtures": [
     {
       "t": "2026-09-05T13:00",
@@ -139,7 +139,7 @@
       "opp": "Atletico Dallas Youth GA 10/11",
       "ha": "A",
       "venue": "Dallas Soccer Park · #2",
-      "score": "",
+      "score": "1-5",
       "unofficial": false
     },
     {
@@ -777,6 +777,20 @@
       "away": "Heir FC",
       "score": "10-0",
       "unofficial": false
+    },
+    {
+      "t": "2026-12-12T10:00",
+      "home": "Atletico Dallas",
+      "away": "Tulsa SC",
+      "score": "5-1",
+      "unofficial": false
+    },
+    {
+      "t": "2026-12-12T11:00",
+      "home": "Dallas Surf",
+      "away": "Oklahoma Celtic",
+      "score": "1-2",
+      "unofficial": false
     }
   ],
   "standings": [
@@ -807,14 +821,14 @@
     {
       "pos": 3,
       "team": "Atletico Dallas Youth GA 10/11",
-      "mp": 16,
-      "w": 8,
+      "mp": 17,
+      "w": 9,
       "l": 3,
       "d": 5,
-      "gf": 22,
-      "ga": 14,
-      "gd": 8,
-      "ppg": "1.81"
+      "gf": 27,
+      "ga": 15,
+      "gd": 12,
+      "ppg": "1.88"
     },
     {
       "pos": 4,
@@ -831,14 +845,14 @@
     {
       "pos": 5,
       "team": "Oklahoma Celtic GA 10/11",
-      "mp": 13,
-      "w": 5,
+      "mp": 14,
+      "w": 6,
       "l": 7,
       "d": 1,
-      "gf": 33,
-      "ga": 37,
-      "gd": -2,
-      "ppg": "1.23"
+      "gf": 35,
+      "ga": 38,
+      "gd": -1,
+      "ppg": "1.36"
     },
     {
       "pos": 6,
@@ -855,26 +869,26 @@
     {
       "pos": 7,
       "team": "Dallas Surf GA 10/11",
-      "mp": 16,
+      "mp": 17,
       "w": 5,
-      "l": 8,
-      "d": 3,
-      "gf": 18,
-      "ga": 26,
-      "gd": -8,
-      "ppg": "1.13"
-    },
-    {
-      "pos": 8,
-      "team": "Tulsa Soccer Club GA 10/11",
-      "mp": 15,
-      "w": 4,
-      "l": 8,
+      "l": 9,
       "d": 3,
       "gf": 19,
       "ga": 28,
       "gd": -9,
-      "ppg": "1.00"
+      "ppg": "1.06"
+    },
+    {
+      "pos": 8,
+      "team": "Tulsa Soccer Club GA 10/11",
+      "mp": 16,
+      "w": 4,
+      "l": 9,
+      "d": 3,
+      "gf": 20,
+      "ga": 33,
+      "gd": -13,
+      "ppg": "0.94"
     },
     {
       "pos": 9,
@@ -972,5 +986,5 @@
       "role": "Manager"
     }
   ],
-  "checked": "2026-12-09T01:35:47Z"
+  "checked": "2026-12-13T21:59:20Z"
 }
