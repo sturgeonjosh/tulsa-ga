@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:30:16Z",
+  "updated": "2026-12-21T13:01:26Z",
   "team": "Tulsa Soccer Club GA 10/11",
   "record": {
     "w": 5,
@@ -12,7 +12,7 @@
     "of": 11,
     "note": "7th on 1.06 points per game, goal difference -12; HTX North 6th on 1.18, Dallas Surf 8th on 1.00"
   },
-  "standingsNote": "Through Sun Dec 13 · as posted on GotSport Mon Dec 14 · GotSport counts no win as more than 5 goals",
+  "standingsNote": "Through Sun Dec 13 · as posted on GotSport Mon Dec 21 · GotSport counts no win as more than 5 goals",
   "fixtures": [
     {
       "t": "2026-09-05T13:00",
@@ -947,6 +947,10 @@
       "source": "https://system.gotsport.com/org_event/events/57952/schedules?team=4470159"
     },
     {
+      "text": "GA has announced the 2027 Champions Cup Finals dates: March 4-9 at IMG Academy in Bradenton, FL. The field for U14 to U19 is 19 club qualifiers plus 5 wildcard teams. The league page names no Frontier Conference club.",
+      "source": "https://girlsacademyleague.com/champions-cup-finals/"
+    },
+    {
       "text": "The Girls Academy league's Instagram feed shows RISE SC player Arianna Rivera with a call-up to the El Salvador U16 national team. The post as shown on the league site carries no date and does not say which RISE team she plays for.",
       "source": "https://girlsacademyleague.com/"
     },
@@ -957,25 +961,17 @@
     {
       "text": "GA has announced a Champions Cup Showcase Qualifier, dated Oct 13. Eight eligible teams in each of U15, U16 and U17 will play inside the top competition groups at Winter Showcase, with the bracket winner earning an automatic berth to the Champions Cup Showcase at the March 2027 Champions Cup Finals. Neither the Frontier Conference nor Tulsa is named in the announcement.",
       "source": "https://girlsacademyleague.com/2026/10/champions-cup-showcase-qualifier-announced/"
-    },
-    {
-      "text": "GA has named Joe Nemzer as its new Sporting Director, announced in November. The announcement is league-wide and names no Frontier Conference club.",
-      "source": "https://girlsacademyleague.com/2026/11/girls-academy-announces-joe-nemzer-as-new-sporting-director/"
-    },
-    {
-      "text": "GA has named Caitlin Young as Senior Director of Player Development and Pathways, announced in November. The announcement is league-wide and names no Frontier Conference club.",
-      "source": "https://girlsacademyleague.com/2026/11/girls-academy-announces-caitlin-young-as-senior-director-of-player-development-and-pathways/"
     }
   ],
-  "notesFallback": "No goalscorers, honors or player news published this week by the club, the GA league or local press. GotSport does not post match sheets for this conference.",
+  "notesFallback": "No goalscorers, honors or player news published this week by the club, the GA league or local press. There were no Frontier games this week, and GotSport does not post match sheets for this conference.",
   "roundup": {
-    "week": "Week of Dec 14",
+    "week": "Week of Dec 21",
     "lines": [
-      "Tulsa split the Dallas trip. They lost 5-1 at Atletico Dallas on Saturday, then won 1-0 at Dallas Surf on Sunday. Both scores are now posted on GotSport.",
-      "That puts Tulsa at 5-9-3 and up one place to 7th of 11 on 1.06 points per game. HTX North are 6th on 1.18.",
-      "Dallas Surf drop to 8th on 1.00 after losing to Oklahoma Celtic 2-1 and to Tulsa. Atletico Dallas also beat Celtic 5-2 on Sunday and stay 3rd on 1.94. Lou Fusz Gold and HTX did not play and are still level at the top on 2.65.",
-      "Conference play now stops for the holidays. Next up is Oklahoma Celtic at home on Sat Jan 23 at 1:00pm at Scheels Sports Complex, JSC #1 Turf.",
-      "Celtic are 5th at 6-8-1 on 1.27. They score a lot and concede a lot: 37 for and 43 against in 15 games. It will be the first meeting of the season."
+      "No Frontier Conference games were played this past weekend. The league is on its holiday break and nothing new has been posted on GotSport since Dec 13.",
+      "Tulsa stay at 5-9-3 and 7th of 11 on 1.06 points per game. HTX North are 6th on 1.18 and Dallas Surf are 8th on 1.00.",
+      "Nothing moved in the table. Lou Fusz Gold and HTX are still level at the top on 2.65, with Atletico Dallas 3rd on 1.94.",
+      "Next up is Oklahoma Celtic at home on Sat Jan 23 at 1:00pm at Scheels Sports Complex, JSC #1 Turf. GotSport lists no other conference games before then.",
+      "Celtic are 5th at 6-8-1 on 1.27. They split their Dallas trip, winning 2-1 at Dallas Surf and losing 5-2 at Atletico Dallas, and have 37 goals for and 43 against in 15 games."
     ]
   },
   "staff": [
@@ -996,5 +992,5 @@
       "role": "Manager"
     }
   ],
-  "checked": "2026-12-21T05:08:48Z"
+  "checked": "2026-12-21T13:01:26Z"
 }
