@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:01:26Z",
+  "updated": "2026-12-28T13:01:18Z",
   "team": "Tulsa Soccer Club GA 10/11",
   "record": {
     "w": 5,
@@ -12,7 +12,7 @@
     "of": 11,
     "note": "7th on 1.06 points per game, goal difference -12; HTX North 6th on 1.18, Dallas Surf 8th on 1.00"
   },
-  "standingsNote": "Through Sun Dec 13 · as posted on GotSport Mon Dec 21 · GotSport counts no win as more than 5 goals",
+  "standingsNote": "Through Sun Dec 13 · as posted on GotSport Mon Dec 28 · GotSport counts no win as more than 5 goals",
   "fixtures": [
     {
       "t": "2026-09-05T13:00",
@@ -943,6 +943,10 @@
   ],
   "notes": [
     {
+      "text": "GA announced its 2027 regional Talent ID dates on Dec 21. The closest one to Tulsa is the Lone Star Talent ID in Dallas, TX on March 20-21. Others include Heartland in West Des Moines, IA on Jan 30-31 and Crossroads in Noblesville, IN on May 29-30. Standout players from the regional events are considered for the National Talent ID Event. The announcement does not say which conferences go to which event and names no clubs or players.",
+      "source": "https://girlsacademyleague.com/2026/12/2027-talent-id-dates-and-locations-announced/"
+    },
+    {
       "text": "Tulsa went unbeaten at the GA Winter Showcase in California, Dec 3-6, and finished top of their four-team U16 Showcase bracket: 1-1 with Salvo SC, 2-2 with Seattle Reign Academy and a 4-0 win over IMG Academy. These are showcase games and do not count in the Frontier Conference table. GotSport lists no goalscorers.",
       "source": "https://system.gotsport.com/org_event/events/57952/schedules?team=4470159"
     },
@@ -957,21 +961,17 @@
     {
       "text": "Lou Fusz Athletic midfielder Jordan Duffing was called into the U.S. U-16 Girls’ National Team training camp in Fayetteville, GA, Sept 1-8. The roster does not say whether she plays for the Gold or White team. She is the only Frontier Conference player on either the U-16 or U-15 camp roster.",
       "source": "https://www.soccerwire.com/news/rosters-u-s-u-16-and-u-15-girls-national-teams-to-hold-concurrent-camp-with-48-total-players/"
-    },
-    {
-      "text": "GA has announced a Champions Cup Showcase Qualifier, dated Oct 13. Eight eligible teams in each of U15, U16 and U17 will play inside the top competition groups at Winter Showcase, with the bracket winner earning an automatic berth to the Champions Cup Showcase at the March 2027 Champions Cup Finals. Neither the Frontier Conference nor Tulsa is named in the announcement.",
-      "source": "https://girlsacademyleague.com/2026/10/champions-cup-showcase-qualifier-announced/"
     }
   ],
   "notesFallback": "No goalscorers, honors or player news published this week by the club, the GA league or local press. There were no Frontier games this week, and GotSport does not post match sheets for this conference.",
   "roundup": {
-    "week": "Week of Dec 21",
+    "week": "Week of Dec 28",
     "lines": [
-      "No Frontier Conference games were played this past weekend. The league is on its holiday break and nothing new has been posted on GotSport since Dec 13.",
+      "No Frontier Conference games were played this past weekend. The league is still on its holiday break and GotSport has posted nothing new since Dec 13.",
       "Tulsa stay at 5-9-3 and 7th of 11 on 1.06 points per game. HTX North are 6th on 1.18 and Dallas Surf are 8th on 1.00.",
       "Nothing moved in the table. Lou Fusz Gold and HTX are still level at the top on 2.65, with Atletico Dallas 3rd on 1.94.",
-      "Next up is Oklahoma Celtic at home on Sat Jan 23 at 1:00pm at Scheels Sports Complex, JSC #1 Turf. GotSport lists no other conference games before then.",
-      "Celtic are 5th at 6-8-1 on 1.27. They split their Dallas trip, winning 2-1 at Dallas Surf and losing 5-2 at Atletico Dallas, and have 37 goals for and 43 against in 15 games."
+      "Next up is Oklahoma Celtic at home on Sat Jan 23 at 1:00pm at Scheels Sports Complex, JSC #1 Turf. It is the first conference game of the new year for either team.",
+      "Celtic are 5th at 6-8-1 on 1.27. They split their last trip, winning 2-1 at Dallas Surf and losing 5-2 at Atletico Dallas, and have 37 goals for and 43 against in 15 games."
     ]
   },
   "staff": [
@@ -992,5 +992,5 @@
       "role": "Manager"
     }
   ],
-  "checked": "2026-12-28T05:08:44Z"
+  "checked": "2026-12-28T13:01:18Z"
 }
